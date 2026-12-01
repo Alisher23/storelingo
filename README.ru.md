@@ -2,7 +2,7 @@
 
 ИИ-локализация карточек Google Play и App Store. Работает с метаданными fastlane — сам fastlane не нужен.
 
-[![npm](https://img.shields.io/npm/v/storelingo)](https://www.npmjs.com/package/storelingo) [![CI](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml/badge.svg)](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/storelingo)](https://www.npmjs.com/package/storelingo) [![CI](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml/badge.svg)](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml) [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-storelingo-blue?logo=github)](https://github.com/marketplace/actions/storelingo)
 
 > Статус: ранняя версия. Покрыт автотестами на Windows, macOS и Linux, но ещё мало проверялся на реальных аккаунтах магазинов. Начните с `pull` и `push --dry-run`, а если что-то не так — [откройте issue](https://github.com/Alisher23/storelingo/issues).
 

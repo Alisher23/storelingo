@@ -2,7 +2,7 @@
 
 AI localization for your Google Play and App Store listings. Works with fastlane metadata — no fastlane required.
 
-[![npm](https://img.shields.io/npm/v/storelingo)](https://www.npmjs.com/package/storelingo) [![CI](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml/badge.svg)](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/storelingo)](https://www.npmjs.com/package/storelingo) [![CI](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml/badge.svg)](https://github.com/Alisher23/storelingo/actions/workflows/ci.yml) [![GitHub Marketplace](https://img.shields.io/badge/Marketplace-storelingo-blue?logo=github)](https://github.com/marketplace/actions/storelingo)
 
 > Status: early. Covered by automated tests on Windows, macOS and Linux, but not yet run against many real store accounts. Start with `pull` and `push --dry-run`, and [open an issue](https://github.com/Alisher23/storelingo/issues) if anything looks off.
 
