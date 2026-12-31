@@ -137,10 +137,16 @@ describe("createPlayApi", () => {
     const a = api(fetchImpl);
     await expect(a.updateListing("e1", { language: ".." })).rejects.toMatchObject({
       code: "E_STORE",
-      message: "invalid Google Play path segment",
+      message: 'invalid Google Play path segment: ".."',
     });
-    await expect(a.listListings("")).rejects.toMatchObject({ code: "E_STORE" });
-    await expect(a.listListings(".")).rejects.toMatchObject({ code: "E_STORE" });
+    await expect(a.listListings("")).rejects.toMatchObject({
+      code: "E_STORE",
+      message: 'invalid Google Play path segment: ""',
+    });
+    await expect(a.listListings(".")).rejects.toMatchObject({
+      code: "E_STORE",
+      message: 'invalid Google Play path segment: "."',
+    });
     expect(fetchImpl).not.toHaveBeenCalled();
     expect(() =>
       createPlayApi({ packageName: "..", getToken: async () => "tok-123", fetchImpl, sleep: async () => {} }),

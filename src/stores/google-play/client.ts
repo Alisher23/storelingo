@@ -35,7 +35,7 @@ function scrub(text: string, token: string): string {
 /** Validates a URL path segment before it is encoded; rejects empty, "." and "..". */
 function segment(value: string): string {
   if (value === "" || value === "." || value === "..") {
-    throw new StorelingoError("E_STORE", "invalid Google Play path segment");
+    throw new StorelingoError("E_STORE", `invalid Google Play path segment: ${JSON.stringify(value)}`);
   }
   return encodeURIComponent(value);
 }
